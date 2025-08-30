@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduHack - Premier Educational Hackathon Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .hackathon-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hackathon-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .countdown-box {
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            padding: 1rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <span class="text-2xl font-bold text-indigo-600">EduHack</span>
+                        <span class="ml-2 text-sm text-gray-500">by TechAcademy</span>
+                    </div>
+                    <div class="hidden md:ml-6 md:flex md:space-x-8">
+                        <a href="#home" class="text-gray-900 hover:text-indigo-600 px-3 py-2 text-sm font-medium">Home</a>
+                        <a href="#hackathons" class="text-gray-500 hover:text-indigo-600 px-3 py-2 text-sm font-medium">Hackathons</a>
+                        <a href="#pricing" class="text-gray-500 hover:text-indigo-600 px-3 py-2 text-sm font-medium">Pricing</a>
+                        <a href="#about" class="text-gray-500 hover:text-indigo-600 px-3 py-2 text-sm font-medium">About</a>
+                        <a href="#faq" class="text-gray-500 hover:text-indigo-600 px-3 py-2 text-sm font-medium">FAQ</a>
+                    </div>
+                </div>
+                <div class="flex items-center">
+                    <a href="#register" class="bg-indigo-600 text-white px-6 py-2 rounded-md text-sm font-medium hover:bg-indigo-700 transition duration-300">
+                        Register Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white pt-24 pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6">Transform Learning Through Competitive Coding</h1>
+                    <p class="text-xl mb-8 text-indigo-100">Join India's premier educational hackathon platform where students collaborate, innovate, and compete in real-world problem solving.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#hackathons" class="bg-white text-indigo-600 px-8 py-3 rounded-md font-semibold hover:bg-gray-50 transition duration-300">
+                            Explore Hackathons
+                        </a>
+                        <a href="#pricing" class="border-2 border-white text-white px-8 py-3 rounded-md font-semibold hover:bg-white hover:text-indigo-600 transition duration-300">
+                            View Pricing
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b347b323-ce1b-4e26-8ab1-b1aec5323d3a.png" alt="Diverse team of students collaborating on laptops during a hackathon event with coding screens and whiteboards in background" class="rounded-2xl shadow-2xl">
+                    <div class="absolute -bottom-4 -left-4 bg-yellow-400 text-gray-900 px-6 py-2 rounded-lg shadow-lg">
+                        <span class="font-bold">8,000+</span> Participants
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="bg-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-indigo-600">50+</div>
+                    <div class="text-gray-600">Hackathons Organized</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold textindigo-600">120+</div>
+                    <div class="text-gray-600">Industry Partners</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-indigo-600">₹2.5Cr+</div>
+                    <div class="text-gray-600">Prize Money</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-indigo-600">95%</div>
+                    <div class="text-gray-600">Satisfaction Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Hackathons -->
+    <section id="hackathons" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Upcoming Hackathons</h2>
+                <p class="text-xl text-gray-600">Join our next generation of innovators and problem solvers</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Hackathon 1 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hackathon-card">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/aa13e538-8066-40a2-a753-1363f4d90c18.png" alt="AI and machine learning hackathon with neural network visualization and data science elements" class="w-full h-48 object-cover">
+                        <div class="absolute top-4 right-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            Early Bird
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">AI Innovation Challenge 2025</h3>
+                        <p class="text-gray-600 mb-4">Building intelligent solutions for real-world problems using AI and ML</p>
+                        
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center text-sm text-gray-500">
+                                <span>🏆 ₹5,00,000 Prize Pool</span>
+                            </div>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <span>👥 3-5 Members</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-gray-100 p-4 rounded-lg mb-4">
+                            <div class="text-sm text-gray-600 mb-2">Starts in:</div>
+                            <div class="flex space-x-2 text-center">
+                                <div class="countdown-box">
+                                    <div class="text-xl font-bold">15</div>
+                                    <div class="text-xs">Days</div>
+                                </div>
+                                <div class="countdown-box">
+                                    <div class="text-xl font-bold">08</div>
+                                    <div class="text-xs">Hours</div>
+                                </div>
+                                <div class="countdown-box">
+                                    <div class="text-xl font-bold">45</div>
+                                    <div class="text-xs">Mins</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <div class="text-sm text-gray-600 mb-2">Expert Judge:</div>
+                            <div class="flex items-center text-sm text-indigo-600 font-semibold">
+                                <span>👨‍💼 Head of AI & ML - Data Analyst</span>
+                            </div>
+                        </div>
+
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹12,000</span>
+                            <button class="bg-indigo-600 text-white px-6 py-2 rounded-md text-sm font-medium hover:bg-indigo-700 transition duration-300">
+                                Register
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hackathon 2 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hackathon-card">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2721d2bc-b206-4596-9004-fe40d54aa025.png" alt="Blockchain and cryptocurrency themed hackathon with digital assets and decentralized technology visuals" class="w-full h-48 object-cover">
+                        <div class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            New
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Blockchain Builders Summit</h3>
+                        <p class="text-gray-600 mb-4">Create decentralized applications and smart contract solutions</p>
+                        
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center text-sm text-gray-500">
+                                <span>🏆 ₹3,50,000 Prize Pool</span>
+                            </div>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <span>👥 3-4 Members</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-gray-100 p-4 rounded-lg mb-4">
+                            <div class="text-sm text-gray-600 mb-2">Starts in:</div>
+                            <div class="flex space-x-2 text-center">
+                                <div class="countdown-box">
+                                    <div class="text-xl font-bold">22</div>
+                                    <div class="text-xs">Days</div>
+                                </div>
+                                <div class="countdown-box">
+                                    <div class="text-xl font-bold">12</div>
+                                    <div class="text-xs">Hours</div>
+                                </div>
+                                <div class="countdown-box">
+                                    <div class="text-xl font-bold">30</div>
+                                    <div class="text-xs">Mins</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹8,500</span>
+                            <button class="bg-indigo-600 text-white px-6 py-2 rounded-md text-sm font-medium hover:bg-indigo-700 transition duration-300">
+                                Register
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hackathon 3 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hackathon-card">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a1508b6f-853b-452c-bce2-ea3149dc82c9.png" alt="Cybersecurity hackathon with network security diagrams and digital protection concepts" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">CyberSecure Hackathon</h3>
+                        <p class="text-gray-600 mb-4">Develop innovative security solutions and protect digital infrastructure</p>
+                        
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center text-sm text-gray-500">
+                                <span>🏆 ₹4,20,000 Prize Pool</span>
+                            </div>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <span>👥 4-5 Members</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-gray-100 p-4 rounded-lg mb-4">
+                            <div class="text-sm text-gray-600 mb-2">Starts in:</div>
+                            <div class="flex space-x-2 text-center">
+                                <div class="countdown-box">
+                                    <div class="text-xl font-bold">30</div>
+                                    <div class="text-xs">Days</div>
+                                </div>
+                                <div class="countdown-box">
+                                    <div class="text-xl font-bold">06</div>
+                                    <div class="text-xs">Hours</div>
+                                </div>
+                                <div class="countdown-box">
+                                    <div class="text-xl font-bold">15</div>
+                                    <div class="text-xs">Mins</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹15,000</span>
+                            <button class="bg-indigo-600 text-white px-6 py-2 rounded-md text-sm font-medium hover:bg-indigo-700 transition duration-300">
+                                Register
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Transparent Pricing</h2>
+                <p class="text-xl text-gray-600">Choose the perfect plan for your team's needs</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Basic Plan -->
+                <div class="bg-gray-50 rounded-2xl p-8 text-center border-2 border-gray-200">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Standard Team</h3>
+                    <div class="text-4xl font-bold text-indigo-600 mb-6">₹8,000</div>
+                    <div class="text-gray-600 mb-8">Perfect for student teams starting their hackathon journey</div>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>3 Team Members</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Basic Workshop Access</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Standard Mentorship</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Digital Certificate</span>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full bg-gray-300 text-gray-700 py-3 rounded-md font-semibold hover:bg-gray-400 transition duration-300">
+                        Choose Plan
+                    </button>
+                </div>
+
+                <!-- Popular Plan -->
+                <div class="bg-gradient-to-br from-indigo-600 to-purple-600 rounded-2xl p-8 text-center text-white transform scale-105 shadow-xl">
+                    <div class="mb-4">
+                        <span class="bg-yellow-400 text-gray-900 px-4 py-1 rounded-full text-sm font-semibold">MOST POPULAR</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Premium Team</h3>
+                    <div class="text-4xl font-bold mb-6">₹12,000</div>
+                    <div class="text-indigo-100 mb-8">Ideal for serious competitors seeking comprehensive support</div>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center">
+                            <span class="text-yellow-400 mr-2">✓</span>
+                            <span>4 Team Members</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-yellow-400 mr-2">✓</span>
+                            <span>Premium Workshop Access</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-yellow-400 mr-2">✓</span>
+                            <span>Dedicated Mentor</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-yellow-400 mr-2">✓</span>
+                            <span>Industry Networking</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-yellow-400 mr-2">✓</span>
+                            <span>Physical Certificate</span>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full bg-white text-indigo-600 py-3 rounded-md font-semibold hover:bg-gray-100 transition duration-300">
+                        Choose Plan
+                    </button>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="bg-gray-50 rounded-2xl p-8 text-center border-2 border-gray-200">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Elite Team</h3>
+                    <div class="text-4xl font-bold text-indigo-600 mb-6">₹15,000</div>
+                    <div class="text-gray-600 mb-8">For teams aiming for the top with maximum benefits</div>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>5 Team Members</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>All Workshops + Bootcamp</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Senior Mentor 1:1</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Priority Judging</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Career Opportunities</span>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full bg-indigo-600 text-white py-3 rounded-md font-semibold hover:bg-indigo-700 transition duration-300">
+                        Choose Plan
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Success Stories</h2>
+                <p class="text-xl text-gray-600">Hear from our past participants</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="text-yellow-400 text-2xl mb-4">⭐⭐⭐⭐⭐</div>
+                    <p class="text-gray-600 mb-6">"The AI Innovation Challenge transformed our learning experience. We built a real-time traffic optimization system and won ₹2,00,000! The mentorship was incredible."</p>
+                    <div class="flex items-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a723e9e3-7f21-4e51-b4ea-86b8816b6c05.png" alt="Portrait of a young female computer science student with positive expression" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <div class="font-semibold">Priya Sharma</div>
+                            <div class="text-gray-500">IIT Delhi, Team Alpha</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="text-yellow-400 text-2xl mb-4">⭐⭐⭐⭐⭐</div>
+                    <p class="text-gray-600 mb-6">"As a blockchain enthusiast, the Builders Summit was perfect. We created a supply chain solution and got internship offers from three different companies!"</p>
+                    <div class="flex items-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d1dba074-332d-4412-9b31-0b212ef570ed.png" alt="Portrait of a male engineering student with confident expression wearing glasses" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <div class="font-semibold">Rahul Kumar</div>
+                            <div class="text-gray-500">BITS Pilani, ChainBreakers</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="text-yellow-400 text-2xl mb-4">⭐⭐⭐⭐⭐</div>
+                    <p class="text-gray-600 mb-6">"The cybersecurity hackathon helped us develop practical skills that aren't taught in classrooms. Our team now has multiple job offers in the security industry."</p>
+                    <div class="flex items-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/03d96f4d-8123-4b4e-abfe-319de126c27d.png" alt="Portrait of a female cyber security student with professional appearance" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <div class="font-semibold">Anjali Patel</div>
+                            <div class="text-gray-500">NIT Trichy, SecureSquad</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section id="register" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Register Your Team</h2>
+                <p class="text-xl text-gray-600">Join the next generation of innovators</p>
+            </div>
+
+            <form class="bg-gray-50 p-8 rounded-2xl shadow-lg">
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Team Name *</label>
+                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="Enter your team name" required>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Hackathon *</label>
+                        <select class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-indigo-500 focus:border-transparent" required>
+                            <option value="">Select Hackathon</option>
+                            <option value="ai">AI Innovation Challenge 2025</option>
+                            <option value="blockchain">Blockchain Builders Summit</option>
+                            <option value="cyber">CyberSecure Hackathon</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="mb-6">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Team Members (3-5) *</label>
+                    <div class="space-y-3">
+                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="Member 1 (Team Lead)" required>
+                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="Member 2" required>
+                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="Member 3" required>
+                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="Member 4 (Optional)">
+                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="Member 5 (Optional)">
+                    </div>
+                </div>
+
+                <div class="mb-6">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">College/University *</label>
+                    <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="Enter your institution name" required>
+                </div>
+
+                <div class="mb-6">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Team Experience Level *</label>
+                    <select class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-indigo-500 focus:border-transparent" required>
+                        <option value="">Select Experience Level</option>
+                        <option value="beginner">Beginner (First Hackathon)</option>
+                        <option value="intermediate">Intermediate (1-2 Hackathons)</option>
+                        <option value="advanced">Advanced (3+ Hackathons)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="w-full bg-indigo-600 text-white py-3 rounded-md font-semibold hover:bg-indigo-700 transition duration-300">
+                    Proceed to Payment (₹8,000 - ₹15,000)
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">EduHack</h3>
+                    <p class="text-gray-400">Empowering the next generation of innovators through competitive learning experiences.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="#hackathons" class="text-gray-400 hover:text-white">Hackathons</a></li>
+                        <li><a href="#pricing" class="text-gray-400 hover:text-white">Pricing</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white">About</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2">
+                        <li class="text-gray-400">contact@eduhack.in</li>
+                        <li class="text-gray-400">+91 9876543210</li>
+                        <li class="text-gray-400">Bangalore, India</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white">LinkedIn</a>
+                        <a href="#" class="text-gray-400 hover:text-white">Twitter</a>
+                        <a href="#" class="text-gray-400 hover:text-white">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2024 EduHack by TechAcademy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple countdown timer (would be enhanced with real dates in production)
+        function updateCountdowns() {
+            const countdowns = document.querySelectorAll('.countdown-box');
+            // This would be replaced with actual date calculations
+        }
+
+        // Form validation
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Registration successful! You will be redirected to payment gateway.');
+            // In production, this would redirect to payment processing
+        });
+
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
